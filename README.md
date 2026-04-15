@@ -110,20 +110,6 @@ Deletes a habit from storage.
 CANDWCCGUAYDXTRBPPM6EQHOOIWABGEOHOSZ6HVUXYXWQ6J4ALT2X5VN
 ```
 
----
-
-## 📸 Screenshot
-
-```
-Create Habit
-<img width="1496" height="744" alt="image" src="https://github.com/user-attachments/assets/36242f80-e468-4229-a701-71eabfea09f5" />
-
-Get Habit
-
-
-
-
-```
 
 ---
 
